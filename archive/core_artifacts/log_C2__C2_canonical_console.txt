@@ -1,0 +1,56 @@
+[I/O] 4 ligne(s) dupliquÚe(s) identique(s) collapsÚe(s) ; 195 plateifu uniques.
+N galaxies exploitables via baseline = 195
+[C2a] 20/195 galaxies
+[C2a] 40/195 galaxies
+[C2a] 60/195 galaxies
+[C2a] 80/195 galaxies
+[C2a] 100/195 galaxies
+[C2a] 120/195 galaxies
+[C2a] 140/195 galaxies
+[C2a] 160/195 galaxies
+[C2a] 180/195 galaxies
+[C2a] 195/195 galaxies
+
+=== C2a f_coh=0.3 ===
+N total=195 ; N delta valide=173 ; K_ok>=45: 173
+mediane(delta_ng = obs-mock) = +0.093970
+IC95 bootstrap = [-0.066478, +0.255219]
+verdict equivalence = OFFSET_NON_DETECTE_NON_EQUIVALENT
+Spearman(delta_ng, Re/PSF) rho=-0.108470 p=0.173521
+INSUFFISANCE_FORWARD_MODEL = NON
+-> control_C2a_paired_delta.csv
+[C2b] 20/195 galaxies
+[C2b] 40/195 galaxies
+[C2b] 60/195 galaxies
+[C2b] 80/195 galaxies
+[C2b] 100/195 galaxies
+[C2b] 120/195 galaxies
+[C2b] 140/195 galaxies
+[C2b] 160/195 galaxies
+[C2b] 180/195 galaxies
+[C2b] 195/195 galaxies
+
+=== C2b f_coh=0.7 ===
+N total=195 ; N delta valide=180 ; K_ok>=45: 180
+mediane(delta_ng = obs-mock) = +0.037175
+IC95 bootstrap = [-0.202638, +0.149402]
+verdict equivalence = OFFSET_NON_DETECTE_NON_EQUIVALENT
+Spearman(delta_ng, Re/PSF) rho=-0.038553 p=0.621907
+INSUFFISANCE_FORWARD_MODEL = NON
+-> control_C2b_paired_delta.csv
+
+=== R╔GRESSIONS C2 ===
+C2a re_psf  : Spearman rho=-0.1085 p=0.1735 | OLS pente=-0.075664 intercept=+0.329088 p=0.1507 N=159
+C2a logMstar: Spearman rho=-0.0120 p=0.8807 | OLS pente=-0.0995783 intercept=+1.1018 p=0.4555 N=160
+C2a z       : Spearman rho=+0.0545 p=0.4939 | OLS pente=-1.57009 intercept=+0.146726 p=0.6528 N=160
+C2a ba      : Spearman rho=+0.0662 p=0.4054 | OLS pente=+0.131315 intercept=+0.0115926 p=0.6893 N=160
+C2b re_psf  : Spearman rho=-0.0386 p=0.6219 | OLS pente=-0.0229437 intercept=+0.063385 p=0.6952 N=166
+C2b logMstar: Spearman rho=-0.0428 p=0.5825 | OLS pente=-0.193112 intercept=+1.96274 p=0.1755 N=167
+C2b z       : Spearman rho=+0.0048 p=0.9505 | OLS pente=-3.68923 intercept=+0.141675 p=0.336 N=167
+C2b ba      : Spearman rho=+0.0341 p=0.6622 | OLS pente=+0.238674 intercept=-0.139223 p=0.5102 N=167
+
+-> control_C2a_paired_delta.csv
+-> control_C2b_paired_delta.csv
+-> control_C2_regressions.csv
+-> control_C2_covariate_hygiene.csv
+-> control_C2_summary.csv

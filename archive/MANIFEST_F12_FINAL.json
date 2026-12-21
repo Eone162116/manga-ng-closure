@@ -1,0 +1,1874 @@
+{
+  "schema": "F12-reproducibility-manifest-v1",
+  "created_utc": "2026-08-31T16:24:39.632284+00:00",
+  "status": "PASS",
+  "scientific_scope": "archive/reproducibility reconciliation only; no new scientific test",
+  "expected_sample_unique_plateifu": 195,
+  "validation_errors": [],
+  "provenance_warnings": [],
+  "prereg_provenance": {
+    "original_present": true,
+    "sha256": "2a64a52aa20fc92669681a182ad2f16325daf2c109f3e56886527e61bddc6104",
+    "expected_sha256_prefix": "2a64a52a",
+    "status": "VERIFIED"
+  },
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.1",
+      "astropy": "7.2.0"
+    }
+  },
+  "commands_canonical": [
+    "py control_C1_reproducible.py --maps <MAPS_ROOT> --frozen <FROZEN> --baseline <BASELINE>",
+    "py control_C2_paired_delta_ng_v3_canonical.py --maps <MAPS_ROOT> --frozen <FROZEN> --drpall <DRPALL> --baseline <BASELINE>",
+    "py reconcile_C3_primary_f03.py --c2a control_C2a_paired_delta.csv --c2b control_C2b_paired_delta.csv"
+  ],
+  "artifacts": [
+    {
+      "role": "input_frozen_sample",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga_ng_results_v6.csv",
+      "relative_path": null,
+      "size_bytes": 17007,
+      "sha256": "8868867fb20e28d4585fd1bdc1aca9b72c0bc4fae00755df23816a2f9bb2017a"
+    },
+    {
+      "role": "input_drpall",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\drpall-v3_1_1.fits",
+      "relative_path": null,
+      "size_bytes": 75360960,
+      "sha256": "9d34371c157bf7d1b98eb389afd8553243af1f37f2efd2527d02fd8698d862b4"
+    },
+    {
+      "role": "code_baseline",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\instrumental_baseline_ng.py",
+      "relative_path": null,
+      "size_bytes": 20659,
+      "sha256": "cbfadce2211431a5b8510a415471310e1c5ee9c16e8620f5d65f3b3c3701eeac"
+    },
+    {
+      "role": "code_C1",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\control_C1_reproducible.py",
+      "relative_path": null,
+      "size_bytes": 2354,
+      "sha256": "f274f28907de662d7b36adf59657cbf287880c7255a3ed6a4462a0eac6fc89b5"
+    },
+    {
+      "role": "output_C1",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\C1_RECONCILED\\control_C1_Asweep_reconciled.csv",
+      "relative_path": null,
+      "size_bytes": 6670,
+      "sha256": "fe7634bdb71d3d6413ef420b2473a688a2551f1df1b28eff38e25ada4d8d9d73"
+    },
+    {
+      "role": "log_C1",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\C1_RECONCILED\\C1_reconciled_console.txt",
+      "relative_path": null,
+      "size_bytes": 970,
+      "sha256": "edf4b51e09845557de98382fc597eb45e4985cdfc3f405ae0500c01f4846886e"
+    },
+    {
+      "role": "code_C2_canonical",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\control_C2_paired_delta_ng_v3_canonical.py",
+      "relative_path": null,
+      "size_bytes": 15410,
+      "sha256": "9fc7c25470827ab3cb04ae55c1a36f0e44aaa46d6e53d9871e5763625dfe4b7c"
+    },
+    {
+      "role": "output_C2a",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\F12_FINAL_RERUN\\C2\\control_C2a_paired_delta.csv",
+      "relative_path": null,
+      "size_bytes": 30962,
+      "sha256": "3b37bf2007915fc06d310ccc3d0aabb5142f677339fea0777985c33d7c6e2ca5"
+    },
+    {
+      "role": "output_C2b",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\F12_FINAL_RERUN\\C2\\control_C2b_paired_delta.csv",
+      "relative_path": null,
+      "size_bytes": 31168,
+      "sha256": "6d6a300440de3defcb0fca2e3b10c7ddc1d4cb28b11db43f4c5e63fc66935619"
+    },
+    {
+      "role": "output_C2_regressions",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\F12_FINAL_RERUN\\C2\\control_C2_regressions.csv",
+      "relative_path": null,
+      "size_bytes": 1155,
+      "sha256": "6ac31a00ece627b6ff31ccca5f56de248bc232a76bcf5799a420809cc09d5a3c"
+    },
+    {
+      "role": "output_C2_hygiene",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\F12_FINAL_RERUN\\C2\\control_C2_covariate_hygiene.csv",
+      "relative_path": null,
+      "size_bytes": 318,
+      "sha256": "8cbacdab182444fb48d23da70eb26061d0a056dad5ec066788e5e34bb86808a3"
+    },
+    {
+      "role": "output_C2_summary",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\F12_FINAL_RERUN\\C2\\control_C2_summary.csv",
+      "relative_path": null,
+      "size_bytes": 474,
+      "sha256": "a2c076233b7ec5dfbf0fc78b4053249ae556aa247f16ff47ef02a3010d380c22"
+    },
+    {
+      "role": "log_C2",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\F12_FINAL_RERUN\\C2\\C2_canonical_console.txt",
+      "relative_path": null,
+      "size_bytes": 2273,
+      "sha256": "9c94e1713ff837d00c02d264ac9ad6b70c86fe8878ee91b4a41fa1874b0e3bde"
+    },
+    {
+      "role": "code_C3_reconciled",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\reconcile_C3_primary_f03.py",
+      "relative_path": null,
+      "size_bytes": 4831,
+      "sha256": "f50794ca2dc116ba186b6f6f4ff5bc15d9dd24de45da7c1041934d5bcd13caa3"
+    },
+    {
+      "role": "output_C3",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\F12_FINAL_RERUN\\C2\\control_C3_tercile_D_reconciled.csv",
+      "relative_path": null,
+      "size_bytes": 1018,
+      "sha256": "4d88daa1dfcd32390733fde17ffec49d6e5f8eee2e75ddeb1b59ae68d1c47098"
+    },
+    {
+      "role": "log_C3",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\F12_FINAL_RERUN\\C2\\C3_reconciled_console.txt",
+      "relative_path": null,
+      "size_bytes": 466,
+      "sha256": "d81a90a4129dd5ef7cefb1cee501373a4d429a2a71578da210ff436a940ef3a6"
+    },
+    {
+      "role": "prereg_frozen",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\TOUR5_PREREG_RECOVERED\\PREREG_controls_L0_v1.md",
+      "relative_path": null,
+      "size_bytes": 6656,
+      "sha256": "2a64a52aa20fc92669681a182ad2f16325daf2c109f3e56886527e61bddc6104"
+    }
+  ],
+  "archived_copies": [
+    {
+      "role": "input_frozen_sample_archived_copy",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\F12_FINAL_ARCHIVE_WITH_PREREG\\core_artifacts\\input_frozen_sample__manga_ng_results_v6.csv",
+      "relative_path": "core_artifacts\\input_frozen_sample__manga_ng_results_v6.csv",
+      "size_bytes": 17007,
+      "sha256": "8868867fb20e28d4585fd1bdc1aca9b72c0bc4fae00755df23816a2f9bb2017a",
+      "source_sha256": "8868867fb20e28d4585fd1bdc1aca9b72c0bc4fae00755df23816a2f9bb2017a"
+    },
+    {
+      "role": "code_baseline_archived_copy",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\F12_FINAL_ARCHIVE_WITH_PREREG\\core_artifacts\\code_baseline__instrumental_baseline_ng.py",
+      "relative_path": "core_artifacts\\code_baseline__instrumental_baseline_ng.py",
+      "size_bytes": 20659,
+      "sha256": "cbfadce2211431a5b8510a415471310e1c5ee9c16e8620f5d65f3b3c3701eeac",
+      "source_sha256": "cbfadce2211431a5b8510a415471310e1c5ee9c16e8620f5d65f3b3c3701eeac"
+    },
+    {
+      "role": "code_C1_archived_copy",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\F12_FINAL_ARCHIVE_WITH_PREREG\\core_artifacts\\code_C1__control_C1_reproducible.py",
+      "relative_path": "core_artifacts\\code_C1__control_C1_reproducible.py",
+      "size_bytes": 2354,
+      "sha256": "f274f28907de662d7b36adf59657cbf287880c7255a3ed6a4462a0eac6fc89b5",
+      "source_sha256": "f274f28907de662d7b36adf59657cbf287880c7255a3ed6a4462a0eac6fc89b5"
+    },
+    {
+      "role": "output_C1_archived_copy",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\F12_FINAL_ARCHIVE_WITH_PREREG\\core_artifacts\\output_C1__control_C1_Asweep_reconciled.csv",
+      "relative_path": "core_artifacts\\output_C1__control_C1_Asweep_reconciled.csv",
+      "size_bytes": 6670,
+      "sha256": "fe7634bdb71d3d6413ef420b2473a688a2551f1df1b28eff38e25ada4d8d9d73",
+      "source_sha256": "fe7634bdb71d3d6413ef420b2473a688a2551f1df1b28eff38e25ada4d8d9d73"
+    },
+    {
+      "role": "log_C1_archived_copy",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\F12_FINAL_ARCHIVE_WITH_PREREG\\core_artifacts\\log_C1__C1_reconciled_console.txt",
+      "relative_path": "core_artifacts\\log_C1__C1_reconciled_console.txt",
+      "size_bytes": 970,
+      "sha256": "edf4b51e09845557de98382fc597eb45e4985cdfc3f405ae0500c01f4846886e",
+      "source_sha256": "edf4b51e09845557de98382fc597eb45e4985cdfc3f405ae0500c01f4846886e"
+    },
+    {
+      "role": "code_C2_canonical_archived_copy",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\F12_FINAL_ARCHIVE_WITH_PREREG\\core_artifacts\\code_C2_canonical__control_C2_paired_delta_ng_v3_canonical.py",
+      "relative_path": "core_artifacts\\code_C2_canonical__control_C2_paired_delta_ng_v3_canonical.py",
+      "size_bytes": 15410,
+      "sha256": "9fc7c25470827ab3cb04ae55c1a36f0e44aaa46d6e53d9871e5763625dfe4b7c",
+      "source_sha256": "9fc7c25470827ab3cb04ae55c1a36f0e44aaa46d6e53d9871e5763625dfe4b7c"
+    },
+    {
+      "role": "output_C2a_archived_copy",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\F12_FINAL_ARCHIVE_WITH_PREREG\\core_artifacts\\output_C2a__control_C2a_paired_delta.csv",
+      "relative_path": "core_artifacts\\output_C2a__control_C2a_paired_delta.csv",
+      "size_bytes": 30962,
+      "sha256": "3b37bf2007915fc06d310ccc3d0aabb5142f677339fea0777985c33d7c6e2ca5",
+      "source_sha256": "3b37bf2007915fc06d310ccc3d0aabb5142f677339fea0777985c33d7c6e2ca5"
+    },
+    {
+      "role": "output_C2b_archived_copy",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\F12_FINAL_ARCHIVE_WITH_PREREG\\core_artifacts\\output_C2b__control_C2b_paired_delta.csv",
+      "relative_path": "core_artifacts\\output_C2b__control_C2b_paired_delta.csv",
+      "size_bytes": 31168,
+      "sha256": "6d6a300440de3defcb0fca2e3b10c7ddc1d4cb28b11db43f4c5e63fc66935619",
+      "source_sha256": "6d6a300440de3defcb0fca2e3b10c7ddc1d4cb28b11db43f4c5e63fc66935619"
+    },
+    {
+      "role": "output_C2_regressions_archived_copy",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\F12_FINAL_ARCHIVE_WITH_PREREG\\core_artifacts\\output_C2_regressions__control_C2_regressions.csv",
+      "relative_path": "core_artifacts\\output_C2_regressions__control_C2_regressions.csv",
+      "size_bytes": 1155,
+      "sha256": "6ac31a00ece627b6ff31ccca5f56de248bc232a76bcf5799a420809cc09d5a3c",
+      "source_sha256": "6ac31a00ece627b6ff31ccca5f56de248bc232a76bcf5799a420809cc09d5a3c"
+    },
+    {
+      "role": "output_C2_hygiene_archived_copy",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\F12_FINAL_ARCHIVE_WITH_PREREG\\core_artifacts\\output_C2_hygiene__control_C2_covariate_hygiene.csv",
+      "relative_path": "core_artifacts\\output_C2_hygiene__control_C2_covariate_hygiene.csv",
+      "size_bytes": 318,
+      "sha256": "8cbacdab182444fb48d23da70eb26061d0a056dad5ec066788e5e34bb86808a3",
+      "source_sha256": "8cbacdab182444fb48d23da70eb26061d0a056dad5ec066788e5e34bb86808a3"
+    },
+    {
+      "role": "output_C2_summary_archived_copy",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\F12_FINAL_ARCHIVE_WITH_PREREG\\core_artifacts\\output_C2_summary__control_C2_summary.csv",
+      "relative_path": "core_artifacts\\output_C2_summary__control_C2_summary.csv",
+      "size_bytes": 474,
+      "sha256": "a2c076233b7ec5dfbf0fc78b4053249ae556aa247f16ff47ef02a3010d380c22",
+      "source_sha256": "a2c076233b7ec5dfbf0fc78b4053249ae556aa247f16ff47ef02a3010d380c22"
+    },
+    {
+      "role": "log_C2_archived_copy",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\F12_FINAL_ARCHIVE_WITH_PREREG\\core_artifacts\\log_C2__C2_canonical_console.txt",
+      "relative_path": "core_artifacts\\log_C2__C2_canonical_console.txt",
+      "size_bytes": 2273,
+      "sha256": "9c94e1713ff837d00c02d264ac9ad6b70c86fe8878ee91b4a41fa1874b0e3bde",
+      "source_sha256": "9c94e1713ff837d00c02d264ac9ad6b70c86fe8878ee91b4a41fa1874b0e3bde"
+    },
+    {
+      "role": "code_C3_reconciled_archived_copy",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\F12_FINAL_ARCHIVE_WITH_PREREG\\core_artifacts\\code_C3_reconciled__reconcile_C3_primary_f03.py",
+      "relative_path": "core_artifacts\\code_C3_reconciled__reconcile_C3_primary_f03.py",
+      "size_bytes": 4831,
+      "sha256": "f50794ca2dc116ba186b6f6f4ff5bc15d9dd24de45da7c1041934d5bcd13caa3",
+      "source_sha256": "f50794ca2dc116ba186b6f6f4ff5bc15d9dd24de45da7c1041934d5bcd13caa3"
+    },
+    {
+      "role": "output_C3_archived_copy",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\F12_FINAL_ARCHIVE_WITH_PREREG\\core_artifacts\\output_C3__control_C3_tercile_D_reconciled.csv",
+      "relative_path": "core_artifacts\\output_C3__control_C3_tercile_D_reconciled.csv",
+      "size_bytes": 1018,
+      "sha256": "4d88daa1dfcd32390733fde17ffec49d6e5f8eee2e75ddeb1b59ae68d1c47098",
+      "source_sha256": "4d88daa1dfcd32390733fde17ffec49d6e5f8eee2e75ddeb1b59ae68d1c47098"
+    },
+    {
+      "role": "log_C3_archived_copy",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\F12_FINAL_ARCHIVE_WITH_PREREG\\core_artifacts\\log_C3__C3_reconciled_console.txt",
+      "relative_path": "core_artifacts\\log_C3__C3_reconciled_console.txt",
+      "size_bytes": 466,
+      "sha256": "d81a90a4129dd5ef7cefb1cee501373a4d429a2a71578da210ff436a940ef3a6",
+      "source_sha256": "d81a90a4129dd5ef7cefb1cee501373a4d429a2a71578da210ff436a940ef3a6"
+    },
+    {
+      "role": "prereg_frozen_archived_copy",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\F12_FINAL_ARCHIVE_WITH_PREREG\\core_artifacts\\prereg_frozen__PREREG_controls_L0_v1.md",
+      "relative_path": "core_artifacts\\prereg_frozen__PREREG_controls_L0_v1.md",
+      "size_bytes": 6656,
+      "sha256": "2a64a52aa20fc92669681a182ad2f16325daf2c109f3e56886527e61bddc6104",
+      "source_sha256": "2a64a52aa20fc92669681a182ad2f16325daf2c109f3e56886527e61bddc6104"
+    },
+    {
+      "role": "code_manifest_archived_copy",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\F12_FINAL_ARCHIVE_WITH_PREREG\\core_artifacts\\code_manifest__freeze_F12_final_archive_v2.py",
+      "relative_path": "core_artifacts\\code_manifest__freeze_F12_final_archive_v2.py",
+      "size_bytes": 16919,
+      "sha256": "9c98a5f15d637601ff370f184195fc4a5e7363cbf0a8bc0e19cbac9948a40706"
+    }
+  ],
+  "maps_inputs": [
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10001-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10001-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9528851,
+      "sha256": "8439f452b54874f34f5613859d7231d7b3ad800ecee7f0a3f269050e4b143241",
+      "plateifu": "10001-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10001-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10001-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 8463995,
+      "sha256": "62fd454df3dea5f782a845c0fbe97bd4cb030c1748825ae68ed76b2a189d663c",
+      "plateifu": "10001-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10001-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10001-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10367619,
+      "sha256": "b7d1a518c0da68149f2067f4a5197847f2019763862596f00c6c372d90095b06",
+      "plateifu": "10001-12704"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10001-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10001-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9994408,
+      "sha256": "81823c30cd920d475fc557a421e0b9111277595bf62099c251bb83edb4d4e7e7",
+      "plateifu": "10001-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10001-1901-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10001-1901-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 1573583,
+      "sha256": "6dd2faa3d855d54a587cfd31f151833cce749af7f0b00309394d73849cb32639",
+      "plateifu": "10001-1901"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10001-1902-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10001-1902-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 1596832,
+      "sha256": "48b13a18d34e448f1d17e77490211d01dc599fa1900d038481c3afb38a740ef1",
+      "plateifu": "10001-1902"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10001-3701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10001-3701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 2950795,
+      "sha256": "78886d40aa93e8f24f50bd1e13f3d913c1824cc6c67503bd9f39095b19eac022",
+      "plateifu": "10001-3701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10001-3702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10001-3702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 3021074,
+      "sha256": "b95096011b3fd3f0ae2221b30f6d0b58bc3f9d787b2d9069ec5bb2b4fa806804",
+      "plateifu": "10001-3702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10001-3704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10001-3704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 2790627,
+      "sha256": "2d5e59235af9b2b6f6482fdf17815891e86fd68e07ca22232bacb4b7a75eb79d",
+      "plateifu": "10001-3704"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10141-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10141-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10796689,
+      "sha256": "8306ea28e2285351db526c302ac8bc970dad441305e960d6b4e0560909341222",
+      "plateifu": "10141-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10141-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10141-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9762328,
+      "sha256": "9da8de7be9ff3f22a1049a563ee4d487699736322dc0c2aeaaf251c221e9cccf",
+      "plateifu": "10141-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10141-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10141-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9817898,
+      "sha256": "b9861e5a462e1b57619e5d7dd10c35dc7e3af76b12c5ac18b6812f8833d23896",
+      "plateifu": "10141-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10142-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10142-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10003908,
+      "sha256": "1ab247f2904286f352a1bf4f499dad3f98ee0982967058f657e6729d2ebb951d",
+      "plateifu": "10142-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10142-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10142-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10111522,
+      "sha256": "ae958f2dd33f88c2d3afd14fbb38450d9ad793ecf6091b9ce6ad830bf4a3b778",
+      "plateifu": "10142-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10143-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10143-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9904958,
+      "sha256": "e97f697279ea7a1dca2d402c674139c1179e64b9bd4b959b8cd8e67b429bd6fa",
+      "plateifu": "10143-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10143-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10143-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9796783,
+      "sha256": "386a4521aa9b36c0ac82184413eda91a019a47765a7b508d2e2041fe84e77f00",
+      "plateifu": "10143-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10143-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10143-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9900568,
+      "sha256": "81e32e8d60a9efa6830c78b7386f61ed18861c3b71721cea22efdedbc7bc081a",
+      "plateifu": "10143-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10144-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10144-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10092267,
+      "sha256": "ced527ba50bb5d73005a30533cd28182670286d1d9645a94ad26f675d97c0acb",
+      "plateifu": "10144-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10145-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10145-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10209201,
+      "sha256": "60cbbaf08e382b338bf59c73fd37c5f2b9d53191bc287c999826280fa51b3069",
+      "plateifu": "10145-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10145-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10145-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9672061,
+      "sha256": "25b30f6102b8541fb1bd2ac92ba7acb0e780880e21fb13d922e7db785e75a8bd",
+      "plateifu": "10145-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10146-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10146-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10233946,
+      "sha256": "8cf4ec30c56f82264c434ee09ea9bcf573467fbad7c794c7a6d058f950722244",
+      "plateifu": "10146-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10147-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10147-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10220225,
+      "sha256": "e0f6d76e91a479b5690364a659203c15e1798490dc62c28800e8e4a15b038f94",
+      "plateifu": "10147-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10147-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10147-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9683008,
+      "sha256": "39e4438f9a6ce13a0a1ae6967a5ac1639ede6abc043133085a247cabea90288b",
+      "plateifu": "10147-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10148-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10148-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10035192,
+      "sha256": "fdc4080eee0977ef5cfb66ad5cebe2d641685b20aad9ba6ce82023a08e41d747",
+      "plateifu": "10148-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10149-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10149-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9892985,
+      "sha256": "fd965222b843986ca66bf4153ce68234de8dd3de267cd30ce8e817d32595d26c",
+      "plateifu": "10149-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10150-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10150-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9733059,
+      "sha256": "e2f2ae019d6a07ab641e5f2a8debc48e83ca0a58318f729bb3efd163f2bca639",
+      "plateifu": "10150-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10213-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10213-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9557698,
+      "sha256": "d46e7969ce4741814699dd3fe00d2be33cdbb036e06ccde59ca39c5e0231f258",
+      "plateifu": "10213-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10213-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10213-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9897059,
+      "sha256": "c3850084fb4c735d53e4139b5e558d37530e7f98abc061e159af2288c56b3f13",
+      "plateifu": "10213-12704"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10213-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10213-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10709484,
+      "sha256": "26f76b4dff45fc0e7ed005bfe98542e458ab5dba66d3888d779ac0954b685dc7",
+      "plateifu": "10213-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10214-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10214-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10155856,
+      "sha256": "cc857805c3787021b82fe1a154f39ca6819bc24b91a3de118ae349b94a51f236",
+      "plateifu": "10214-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10214-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10214-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10527249,
+      "sha256": "0f87ab3f03209c6ecf67e2beca674a542cc2288f91ad4c0fb900cd3b3b8a9c71",
+      "plateifu": "10214-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10215-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10215-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10083611,
+      "sha256": "429087690affad42f02475720df89f42d4846f0bc59e8c4a256206431ebcd5a1",
+      "plateifu": "10215-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10215-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10215-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10061324,
+      "sha256": "a86244606a85254d6d76989e03822dca9f288dca15be53f7a5d871bd5ed0e92b",
+      "plateifu": "10215-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10215-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10215-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10943106,
+      "sha256": "22844e6e2c1a32262aa44d8dcd4358f00767098dc9a8420fe85edf00a0dff355",
+      "plateifu": "10215-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10215-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10215-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10879809,
+      "sha256": "4364d39b5b06f1bd43ce7397e81eae35ccee7a27107127c3b99450c20e659395",
+      "plateifu": "10215-12704"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10215-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10215-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10268271,
+      "sha256": "88dd705811cfb9e67a83bf74d0c5c8f6508acb483d05f814298d01d12fc1de16",
+      "plateifu": "10215-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10216-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10216-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9881313,
+      "sha256": "66d40073ca079635a7aff640a29998abd2ff4512e551b3e911abe546ebb1d109",
+      "plateifu": "10216-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10216-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10216-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9939834,
+      "sha256": "19c3668012cf614fcbab62e78830e225c921af7ab89a1419420cc4dda06d3a28",
+      "plateifu": "10216-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10216-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10216-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10472921,
+      "sha256": "fb9e0b4b662d2e50ed4397be54f2c031ad00642832639132659383b940aa8c93",
+      "plateifu": "10216-12704"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10216-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10216-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9934358,
+      "sha256": "5dbcfeb039f91510dd4867f330f053e9761d7b43adbe4bc36a4cd2371d847635",
+      "plateifu": "10216-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10217-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10217-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10195506,
+      "sha256": "b3412464a6d7e7802e9e0b0ec9faae162589b54df40612a75f8fe7c4263144bf",
+      "plateifu": "10217-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10217-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10217-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9532614,
+      "sha256": "543ccb7f9a25b234da57808900606ff3407404b7d353d4c5f4c4a4cd297ef66e",
+      "plateifu": "10217-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10217-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10217-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10655760,
+      "sha256": "3765cbd3ff7a94190c3a2d1ef0c564e37e46dad79bef46a4d40390149dd6f08f",
+      "plateifu": "10217-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10217-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10217-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10797593,
+      "sha256": "e55c993232449f174fd8015aee7d6853144b97919e6953d599eeb6a1d76daa84",
+      "plateifu": "10217-12704"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10217-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10217-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10489897,
+      "sha256": "138b8702899c061033637c7e81f9264444312f0fb07cf344a27dce9a73e9cb25",
+      "plateifu": "10217-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10218-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10218-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9778663,
+      "sha256": "188881190f16378e8c92905d3701312d2edea55150eca6c398240223eb5f1e89",
+      "plateifu": "10218-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10218-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10218-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10497087,
+      "sha256": "03487bbc3e9a1aa725422078c956f86020e4ecf0c9b54551516c1cb3fe310014",
+      "plateifu": "10218-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10218-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10218-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10728845,
+      "sha256": "37f5cb347af0f51704722c03fd84989e816ef8b4cc835eac025c11bed85033db",
+      "plateifu": "10218-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10218-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10218-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10580032,
+      "sha256": "5f4d04d0908f23c3530f0116671d710f94a8fb25733eb22fe3aac981287484ab",
+      "plateifu": "10218-12704"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10219-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10219-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10400238,
+      "sha256": "523b20c87690d0ad379619c61a057e984fd7602f45776b73e46c0e9940715053",
+      "plateifu": "10219-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10219-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10219-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10702663,
+      "sha256": "30571f6c5764dca6227aebf4a92e5c0582437548eb91e385ce85e8d8493ecdde",
+      "plateifu": "10219-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10219-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10219-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10100712,
+      "sha256": "057610e36d4014c8a466adc9adf8240cb08b28ce9b8bb9175d61f71e685455e5",
+      "plateifu": "10219-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10219-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10219-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10520916,
+      "sha256": "24ec6d93b14b5cab10b86e0c213713a17690b8b28f65dcc1f65c8fdabbed3ca3",
+      "plateifu": "10219-12704"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10219-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10219-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9875553,
+      "sha256": "5b5b63c301fb18de574314952855329461670defc0c0b4cee78b46eeeccdf71c",
+      "plateifu": "10219-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10220-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10220-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10760043,
+      "sha256": "652eff45b53e3a308372337a32df6b9959e5ac10bb0954565be22a27451ff586",
+      "plateifu": "10220-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10220-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10220-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10449684,
+      "sha256": "b5163a6b0a45a48dd1e91913c0b3706b299764cfdcb0d23cd90156edf92371d1",
+      "plateifu": "10220-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10220-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10220-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10775374,
+      "sha256": "ef9bce7ce5cac8fb4afc715b8ceef7fc9de732bd7d2fb56ffdb2e27621a18c3b",
+      "plateifu": "10220-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10220-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10220-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10787506,
+      "sha256": "5251645efa3a4a46a55260d2c4c1489789446f9fb4ef7a698663d3a92d156a36",
+      "plateifu": "10220-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10221-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10221-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10289357,
+      "sha256": "0c93c1b669afc07e0729cddd29407bbb10c2b1795a28df97fb9e4d1202543759",
+      "plateifu": "10221-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10222-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10222-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10222928,
+      "sha256": "c3ee038b8027cbc682ed28a2af7fde3ddda3f04285ded1856ed6cfdb30a0b31f",
+      "plateifu": "10222-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10222-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10222-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10327164,
+      "sha256": "b1c5a848c469319f1e93b9e1fef539125eb1f6f66762997f431710fe5b5f46a9",
+      "plateifu": "10222-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10222-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10222-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9771000,
+      "sha256": "136d3a35416c54259764655e1edd27873bb5cf6a1b3a0c75437193359fe94f02",
+      "plateifu": "10222-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10222-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10222-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10057742,
+      "sha256": "928cf5f1ebf59db4caf95447df4f7b30b3775a1a91190e4eb347130bf331c0d6",
+      "plateifu": "10222-12704"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10222-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10222-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9891733,
+      "sha256": "888a4d4e2406f932ecb70decb5e3be62dc2d7fefcc7feacda8b48df0ba733c02",
+      "plateifu": "10222-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10223-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10223-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9846538,
+      "sha256": "62202482b8e4c75305b4ef352c83c15e140c5753ab09a21294dcdad8b67bf720",
+      "plateifu": "10223-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10223-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10223-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9952545,
+      "sha256": "490b59618177566947d9af8612c8cc1ed70112745292ff4fe3fb77f5e83fb7ce",
+      "plateifu": "10223-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-10223-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-10223-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9810823,
+      "sha256": "288459542c4bab96a333952152e43a1d2e341b621c1569d6b8e6207605c83389",
+      "plateifu": "10223-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-7443-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-7443-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10042092,
+      "sha256": "f6604852ad00d1c1b0154b86cf6b6bb1091db286d58a4fefafec0d514f44c869",
+      "plateifu": "7443-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-7443-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-7443-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10289631,
+      "sha256": "9e6eb44f2f449d432fbd09afe77ca59e5bf0ec32059b4145905336869ec5e612",
+      "plateifu": "7443-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-7443-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-7443-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 11162876,
+      "sha256": "288c0396e3e1aa624b49714de2898a5bead43d129d78b1d941b36a5bd90bc10e",
+      "plateifu": "7443-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-7443-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-7443-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10998358,
+      "sha256": "3603bd9858294b14cd776fcc56e31606aeb93348d14ff98fd5ea17f866eebfdc",
+      "plateifu": "7443-12704"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-7443-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-7443-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10380668,
+      "sha256": "e038c5add7beb3fa7cf4c23166c2cc93dffdf301a838d0f233304d02c2eb4127",
+      "plateifu": "7443-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-7495-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-7495-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10120676,
+      "sha256": "fe99cc50abb42ba3a5d8175923ea595703ce75a22323330c71b89bbdf36ae19f",
+      "plateifu": "7495-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-7495-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-7495-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10569491,
+      "sha256": "7b7655a89810a2b71b4aa54c0c656a0824cc0781f3eb914091f8b04580da6eff",
+      "plateifu": "7495-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-7495-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-7495-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10900270,
+      "sha256": "2d777a34b9357889e0672eb15f9d9db965b72aaaf028d30f5f7c9ac1ffe56a3e",
+      "plateifu": "7495-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-7495-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-7495-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10826752,
+      "sha256": "a683643dd1578eecfe490c1aa8a65bc7dd460bf76bcda24f2853b078a3784fd6",
+      "plateifu": "7495-12704"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-7495-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-7495-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10212727,
+      "sha256": "38070046c51ed689fe206a5df84ae31100e711b4fc068df54b3bf6dda44fbb49",
+      "plateifu": "7495-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-7815-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-7815-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10189529,
+      "sha256": "6853de9ab0d3483cd2240709290ebe03d82b1af4c8520c4143bcff626dac76fc",
+      "plateifu": "7815-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-7815-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-7815-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9487012,
+      "sha256": "e967429e8a67c8381e7b18899aac4d6b08f72b6306a7c6c781fbd98fd9350c85",
+      "plateifu": "7815-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-7815-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-7815-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10194214,
+      "sha256": "6286f1d0ba5d48a9fcdb0effc3fe9a4a73dbc3a00abb7c4949d70ecc58e0e7a3",
+      "plateifu": "7815-12704"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-7815-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-7815-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9960940,
+      "sha256": "936e764d7e676003e1fe360d9f94a4870865a3837a6c621d64847fff7f59cd27",
+      "plateifu": "7815-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9864-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9864-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10193944,
+      "sha256": "668afc8891634a349d59b99fac64a96686e87ea66ad4dae358fcaa80a49af5c7",
+      "plateifu": "9864-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9864-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9864-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9897420,
+      "sha256": "917d7130435aba07e2ef4ed1633b8ec8e89bc9d92ee23cb05f852d76a94350cb",
+      "plateifu": "9864-12704"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9864-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9864-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9977803,
+      "sha256": "6c6a7ba3632f39fb345fa454473b1e985ad836c2594572dfa64555304e269191",
+      "plateifu": "9864-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9865-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9865-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10549297,
+      "sha256": "a97ae00b0b726c658e221d7325618d53732a1f6b71787d7abc2e525731061190",
+      "plateifu": "9865-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9865-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9865-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10605591,
+      "sha256": "57e265fdb48a5dddc593c93e04635825987618f65b7719c15c2be438e589615c",
+      "plateifu": "9865-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9865-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9865-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10327453,
+      "sha256": "aab5d62ae9d29f569bcd0b10ef31744c687746d22afee9720d93316096dd4fda",
+      "plateifu": "9865-12704"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9865-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9865-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10599587,
+      "sha256": "a82e1c25134aa88b88c8ac526e97bbe2c89791678fbf41db910a7f58db25e120",
+      "plateifu": "9865-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9866-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9866-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10385956,
+      "sha256": "3088b14957c5b49a47f37383cb12f28bcc20933b047871a80531e5ffc1ecce2f",
+      "plateifu": "9866-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9866-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9866-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10496529,
+      "sha256": "05ef0569a456de67c1797ea97f15597e29aed2aec173b717ce1c6e16a4340586",
+      "plateifu": "9866-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9866-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9866-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10605570,
+      "sha256": "1536a2b2bb2ebf8e651afbb22e6c57ae823316913b1160a448b086dd43ef0cf8",
+      "plateifu": "9866-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9866-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9866-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10509445,
+      "sha256": "c2d9aad7fcb04e0c9fa9fd34a292693392d95ae14606bd6318584dd31fd971c9",
+      "plateifu": "9866-12704"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9867-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9867-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10530363,
+      "sha256": "f3a9c26739d3de6eb09dacb56eb392cf856b59b1fc5b332fe226b8b91573ac3f",
+      "plateifu": "9867-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9867-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9867-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10085896,
+      "sha256": "4a263db3315ffa2f8fef6a9c2514c257bf516bbba2a8d965a38602d6939d1784",
+      "plateifu": "9867-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9867-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9867-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10791506,
+      "sha256": "61fbbd602d23c7986cc25bd4e1bfd20033cb8e38ae0b151c94aaa63842daa35f",
+      "plateifu": "9867-12704"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9867-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9867-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10329766,
+      "sha256": "352694012fbc0fef18decb248d222c6c8f6ae588abdf90ed258a8aaa9d15c713",
+      "plateifu": "9867-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9868-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9868-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9392320,
+      "sha256": "3a6a536847c443316de554f94b69a968c68618192b877071f0684ebdb894cfd3",
+      "plateifu": "9868-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9868-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9868-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10396457,
+      "sha256": "2ca19ebcaa8fcbc69a0b62cbcc71fd491be78ffc24bcb3989e3b92d8f0b8ba85",
+      "plateifu": "9868-12704"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9868-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9868-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10218964,
+      "sha256": "2d7f132a9fd2aceea5c1d05d7518bcacdf6842dc1139e7679b8e4d05c9d25484",
+      "plateifu": "9868-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9869-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9869-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9433524,
+      "sha256": "3393233ad02189718d950cbad8b2d4f8797992b154ad277e8c954071f815a387",
+      "plateifu": "9869-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9869-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9869-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10556632,
+      "sha256": "0eb4fdb5b94a1095c18db47a3834f4b4f367e4b54171a04d8d95fd8b51b3851d",
+      "plateifu": "9869-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9869-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9869-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10862653,
+      "sha256": "9feaf691399b6da58d8b518274ed31ac6b714c86e422a055ec104933b6262c2e",
+      "plateifu": "9869-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9869-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9869-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9476710,
+      "sha256": "6dc66c35678f3fb56df66f12dd0fe1d002c167a8c55cea8972d300c7e852ea16",
+      "plateifu": "9869-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9870-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9870-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9959798,
+      "sha256": "14248f681e73578fd010890d41be6f6681713eb521358a22826c7e12baeac3e7",
+      "plateifu": "9870-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9870-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9870-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10275491,
+      "sha256": "d08274df3c6c24517c3e5cb4ec08e2d2f91e35889b4b8df7a268f702487438fc",
+      "plateifu": "9870-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9870-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9870-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10557054,
+      "sha256": "aaf00e0e6ae3df9935fde81d58c2bd2d4088f1e933d0183bba8418ff092f888d",
+      "plateifu": "9870-12704"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9870-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9870-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10113963,
+      "sha256": "c132e312cf173a1fba549bb9b13dac24ecdcc158a9d938ce530e6415370f0077",
+      "plateifu": "9870-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9871-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9871-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10242278,
+      "sha256": "7b3491c305d40916ca00cb668a173ff8af29bba069b656c8b9c63ba37e91a11f",
+      "plateifu": "9871-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9871-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9871-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10852239,
+      "sha256": "2fa43d10dbfa34b37684b1b08acc9ed427b9e117dd54eeeb3c4404ab22e8505d",
+      "plateifu": "9871-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9871-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9871-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10546779,
+      "sha256": "7412559211b357e00db40f32eeb83f09b04609bb0548b3e3c5da4baf5eff95ff",
+      "plateifu": "9871-12704"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9871-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9871-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10677921,
+      "sha256": "f652c15c495787817f5dde8db70f142961883378c534ad0b1bb95f4959145286",
+      "plateifu": "9871-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9872-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9872-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10203462,
+      "sha256": "5d621a6b24aebd3954770cb86e2c1f1ddca74a28e0d2b9654c0be4ab49646d32",
+      "plateifu": "9872-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9872-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9872-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9577082,
+      "sha256": "3061c6dc7fca399854b359491a461202029b6101913af31bcd110f32ad9605b0",
+      "plateifu": "9872-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9872-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9872-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9638712,
+      "sha256": "3803e2b954c2fe1039212424e22e24c179cab409fa746f001095621d0b8224ea",
+      "plateifu": "9872-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9873-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9873-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9754763,
+      "sha256": "cbcb0620d9837eaec0c42489d501d5265276abc1a2ebcee2b26fe53e86eb164b",
+      "plateifu": "9873-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9873-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9873-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9349385,
+      "sha256": "39984181080bae5b4664522a512096a1af94dfc719cbbdb08f04ef248edf7c12",
+      "plateifu": "9873-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9873-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9873-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10242226,
+      "sha256": "9a4db1d6e45e0cc7da80ba739778c1302f248f6f6c769f5c42cf1e57889b7f28",
+      "plateifu": "9873-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9874-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9874-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9340538,
+      "sha256": "a1c17b433fd871849aaaa9e9d5a9f2e2e4535ca4cbc56accfd21fcdfd318a632",
+      "plateifu": "9874-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9874-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9874-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9825861,
+      "sha256": "43d5b599b3b5eb79881046dfee06042e8d01e2a07d48f7c5966b453cc684db04",
+      "plateifu": "9874-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9875-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9875-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9952829,
+      "sha256": "2e829ea168cef46fba7de4f7c55c295ee0a9d1bb1cb5b07482e94a87c857df77",
+      "plateifu": "9875-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9875-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9875-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9354761,
+      "sha256": "cbf2eed7a9ab605d0913c5b1365733659bc2dbb0331b54c4bb81c9e7c7857672",
+      "plateifu": "9875-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9875-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9875-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10351737,
+      "sha256": "5303e288c34339b866b961be2e2b9b115c7c33f769de3e3260e74bb70b26c51d",
+      "plateifu": "9875-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9876-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9876-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10101201,
+      "sha256": "651eba0d70293833a3cf2e725205f6e7e6f057fcb34aee86146e08b3de4ea35c",
+      "plateifu": "9876-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9876-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9876-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10362613,
+      "sha256": "0a1e01bce7af50b94e1cbde3b2ba760b6244074599922cbcede78a3505398314",
+      "plateifu": "9876-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9877-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9877-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10059732,
+      "sha256": "2c376cb8216d397bcdd3e70a09edf1d3e83d3cc8ac8a0bd0b4444088bbf9e9d5",
+      "plateifu": "9877-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9877-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9877-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9933963,
+      "sha256": "3791c36f6c73c979ad97ddfc460e617805c9878c6925aefad15295c1c150e622",
+      "plateifu": "9877-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9877-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9877-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10122426,
+      "sha256": "a5d3233cdc75fcf50dc1b7f95743caf07bfa3fcd50a8336a0df05af6dddb9264",
+      "plateifu": "9877-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9878-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9878-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10739255,
+      "sha256": "4175e9daccc6fdd03fb08794552a6bb85aa5ec65ede43a629977b881de5438d6",
+      "plateifu": "9878-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9878-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9878-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10322697,
+      "sha256": "2d7d3408fc7ec77f1f75a50e2ae6df33e2c1701ea2f621fe0e6769ba55bbbf9c",
+      "plateifu": "9878-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9878-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9878-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10007690,
+      "sha256": "b2a7610d96bdd67edce6d73590629460a9a76b287c4305e77d66cecc3bb2017d",
+      "plateifu": "9878-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9878-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9878-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10648278,
+      "sha256": "5a575567b06e89605b1250a82a801a3dcfe5dab4bc1c5180af7402bdec43ad08",
+      "plateifu": "9878-12704"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9878-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9878-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10118962,
+      "sha256": "eb7a6bc74b29f4e879ca8e255c5adf2bc8b460bc03c484824d13c22ef4400421",
+      "plateifu": "9878-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9879-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9879-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10239043,
+      "sha256": "ed568ed3ce65a2178e7b08e240c49a1c9e3de569b02ab9ee5c201a3e3e44902b",
+      "plateifu": "9879-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9879-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9879-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 11191029,
+      "sha256": "d95a5fbb8f46f9b0565e50f9abbe0a54ac79492f0501f7225d23889f198f6063",
+      "plateifu": "9879-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9879-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9879-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10657042,
+      "sha256": "24f88a082ef64c9f3572fab6e463536ab088076d7e8e3203a5c5da0eae107689",
+      "plateifu": "9879-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9879-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9879-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10517451,
+      "sha256": "991cc1bf0d48770eb17fec2fea660cc681d00b412e9f54f5ef908ce6a5d3322e",
+      "plateifu": "9879-12704"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9879-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9879-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10573309,
+      "sha256": "7f08fbf87f65db7374d59c98c11a4ef3a9920a707821011e2970e407251ece1d",
+      "plateifu": "9879-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9880-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9880-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9965480,
+      "sha256": "1073dcf410ed4e79478588004639cb16a018b16284062add388d7c721d949ba9",
+      "plateifu": "9880-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9880-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9880-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9616505,
+      "sha256": "6b00c7f00edffed573ed8a6b801b5ae88708735e6a92ee1d386dc78818314cc4",
+      "plateifu": "9880-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9880-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9880-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9938686,
+      "sha256": "5594a5305e86988be2a185a392c6352174cdd0c4c2e2ddce064fc5b60fc3f846",
+      "plateifu": "9880-12704"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9880-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9880-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9866894,
+      "sha256": "a8b4a3e56f169a14f5c777e89eb39145de26350e327496bf148af1170afd17c6",
+      "plateifu": "9880-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9881-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9881-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10403034,
+      "sha256": "8b09b9b2281b2d8a3444f6e701205ab1c0f4765ad7cd06c3c150ae0871418369",
+      "plateifu": "9881-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9881-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9881-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10007473,
+      "sha256": "dc54098ae7c5f82f6136867cdebae13ffd01d4f4d3fec47f9c0f0599be88987e",
+      "plateifu": "9881-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9881-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9881-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10322132,
+      "sha256": "9b0888f22050152816b05ae75e93b957ddacc601a2614ff2cb0d80f0a7ba9a56",
+      "plateifu": "9881-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9881-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9881-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10282925,
+      "sha256": "cbcf5482de6204524bf07d02fd144eb8abaa29b30a9601928a3e647842ceb8cb",
+      "plateifu": "9881-12704"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9881-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9881-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10655885,
+      "sha256": "e89fd238c120b8e00c8f3458936091f79469956ed05d6c062c41d374e79cf946",
+      "plateifu": "9881-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9882-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9882-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10414918,
+      "sha256": "7bedc4bc5b9e25bf3405cd270d888ab7193587937284183d85209d033345b258",
+      "plateifu": "9882-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9882-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9882-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10718904,
+      "sha256": "c7929715fc6f10627adbf7a3977182c785a619cb63ea756d39c5af88a07aa2e1",
+      "plateifu": "9882-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9882-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9882-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10366595,
+      "sha256": "797b39215f4a5f9d7215df117ac3a114a44136a17f363b49e46e12cce162aeb2",
+      "plateifu": "9882-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9882-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9882-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10970771,
+      "sha256": "a6b112ffc9394c941e865942641b38b4c96ba46cd5a91998a1103a48e2de2bc7",
+      "plateifu": "9882-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9883-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9883-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10318156,
+      "sha256": "bbb47267f3d68f67385b9228601b4f835930e67362dc32ff19044a7b9de81ad7",
+      "plateifu": "9883-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9883-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9883-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9644921,
+      "sha256": "e3b25ff7d79558c098a6a5e03270cfb19967539904380c568308d0b7c76d148a",
+      "plateifu": "9883-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9883-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9883-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10136730,
+      "sha256": "43e35fdb32a67417fabef6cf1bb92f0561fa67f6708d5cf366961f1721142da4",
+      "plateifu": "9883-12704"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9884-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9884-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10205147,
+      "sha256": "9a6cc170abd294419e01761a2d9090caaa586c627e01275ae89bdb37230e7db7",
+      "plateifu": "9884-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9884-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9884-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10453130,
+      "sha256": "bd179d38a00767c3e76da6b11873b0f73055284ea20534e8428caa3f26661d7c",
+      "plateifu": "9884-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9884-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9884-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10510791,
+      "sha256": "523b8eb93f23a6f3dd455e29b43fa4e282d7421400bfed6d7055c855bf58dc5e",
+      "plateifu": "9884-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9884-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9884-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10318265,
+      "sha256": "a2d22907478160e459ced1e63c3e1bcc8c9e9701ee194865f24a7b020fe1bbb4",
+      "plateifu": "9884-12704"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9884-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9884-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9976263,
+      "sha256": "815dbe35c2fa4b4f40efb75c3985b15a0f277be30079ac8929ecdd8368b5ed4a",
+      "plateifu": "9884-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9885-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9885-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9471069,
+      "sha256": "b7576e4620ea160ea6edbe4805484935dab1a8adac210f4b01a17ac66027d670",
+      "plateifu": "9885-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9885-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9885-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10016860,
+      "sha256": "1fbb5a9e0f5d58cfc115e09d14775d8a8a10af5e64c20fbb166d3fb8d66aba55",
+      "plateifu": "9885-12704"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9885-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9885-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10475084,
+      "sha256": "6afa243664faa5adaa9e6764167a728e242d10002a90a9d16b3699f12b8ff600",
+      "plateifu": "9885-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9886-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9886-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10555242,
+      "sha256": "cba0579175fa7a5ac7d5506d361c3802b43fb5c5eaa17b78dffd62c99b7811a6",
+      "plateifu": "9886-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9886-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9886-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10015952,
+      "sha256": "942062712de18052e63f2bfa13de03db72dedb9d2fed5944fe2385b2ffd143c4",
+      "plateifu": "9886-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9886-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9886-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10731434,
+      "sha256": "9c9af2e79ef949ebf939409a1cce3b8a9bfe6245f750010367149c1183ead383",
+      "plateifu": "9886-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9886-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9886-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10968964,
+      "sha256": "24bcca5074365228a0efebb75397f49d913fd2616d9fe9cd59fca979b0fb3875",
+      "plateifu": "9886-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9887-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9887-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10590830,
+      "sha256": "30d1c7ef613d38c9583d6df3c81fe78d88550bed122099facd3d2eb8413b8556",
+      "plateifu": "9887-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9887-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9887-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10501690,
+      "sha256": "f01b30c46f395826f3099d260c48ba7c2a19e17e549c854ecd3d4b83feafee3b",
+      "plateifu": "9887-12704"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9887-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9887-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10554340,
+      "sha256": "de6254eb8eb16054ab0806e52958331eec1f1a900dd1f608ae9151df742f8209",
+      "plateifu": "9887-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9888-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9888-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10892327,
+      "sha256": "4a1281d970ceb40d305ea17e1f07b24df2ef8cd4bf377943023f143f9f5b44a6",
+      "plateifu": "9888-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9888-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9888-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10053985,
+      "sha256": "d6bc64db38cfcd0f7efa75338b49768592140f15109a009c19fafaa6fc19a20b",
+      "plateifu": "9888-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9888-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9888-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10181652,
+      "sha256": "9dc440985bc3e3bf40ae2bc15c2ae21d3e556b49f70d2ad2f96ed1b926c6fe9c",
+      "plateifu": "9888-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9888-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9888-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10629906,
+      "sha256": "f7276ba69467695389e68e5a0646e669ed79c53766e4c48e445c5b18fad00658",
+      "plateifu": "9888-12704"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9888-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9888-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 11029217,
+      "sha256": "63a84f961dd1b7d2ba2b6f6eb38dd95ba04809c8cbbca805a99cf4f2eeb8b416",
+      "plateifu": "9888-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9889-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9889-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9570938,
+      "sha256": "e3fb144ea260ccb2d6713933cac2c58f14f2573f93ccce9d88663695e1ce0779",
+      "plateifu": "9889-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9889-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9889-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10279837,
+      "sha256": "06344aa1ecb869ab92ea80ef27da3619dbe2f426e5f06def251c48a64397ce55",
+      "plateifu": "9889-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9889-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9889-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10171215,
+      "sha256": "6adb46dc68c51ade240e52cfe730d855004ca867d0b68bf231a7b281819c92c2",
+      "plateifu": "9889-12704"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9889-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9889-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9822886,
+      "sha256": "c1b1e59596e5e7ca194753df0a05f541197b8be7da0a650b0b6a4a935d80d520",
+      "plateifu": "9889-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9890-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9890-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9826725,
+      "sha256": "e8c26d779e461bd3fa1d2d0b2da33e6d79cb81f004eb3dc1825699c62ff6ccb4",
+      "plateifu": "9890-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9890-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9890-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10161187,
+      "sha256": "0d6f537f4c0bf47fdca93d3b66e38214f305c959df3321cd2c235ce297408aa5",
+      "plateifu": "9890-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9890-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9890-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10033472,
+      "sha256": "cdcb668f8644c65046b0e60396a4862d8dc6d45134788ba0d08f7fcddb4adb79",
+      "plateifu": "9890-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9890-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9890-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9899414,
+      "sha256": "636851568f7bd3766c2fe240dfc34f1f1104662bac62c56e5ee76365d2a4163b",
+      "plateifu": "9890-12704"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9890-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9890-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10018166,
+      "sha256": "51ce6fa7f162e30304f26f92fba10e8f43dd742fc874eac898d6775d429af087",
+      "plateifu": "9890-12705"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9891-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9891-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9796984,
+      "sha256": "36d5b7dc0846d92456784ff97d50b0fabcf8678ab5519eea43a029674dfa30db",
+      "plateifu": "9891-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9891-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9891-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9778991,
+      "sha256": "fe81865cd6f570a2f17b9a282c29c4959a6eac4b3be3eb62ae814c5e8194d9d4",
+      "plateifu": "9891-12704"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9892-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9892-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9582518,
+      "sha256": "550eee66a2772d6e83b15602bef9da5463e59220a80fbdaba774eb246b9eccb1",
+      "plateifu": "9892-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9892-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9892-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10090455,
+      "sha256": "a4c81adfd4a0d41c595c1eba306e528b87e871c55e07e7d287c8f9749a396984",
+      "plateifu": "9892-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9892-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9892-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10246847,
+      "sha256": "95f9437df70e4db69db91c406dc69bfd0fb7a0353b492c4ca591882adc74f4ba",
+      "plateifu": "9892-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9892-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9892-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10476329,
+      "sha256": "fa80fa9805123bde1349788cff2f52ebe25153d86dbbf6f9b957986497573f96",
+      "plateifu": "9892-12704"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9893-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9893-12701-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10708371,
+      "sha256": "ab229fd5434b4bd53b33529dc751cf0446877d069bf52fdec5b13bcb68fc00bb",
+      "plateifu": "9893-12701"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9893-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9893-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 9987370,
+      "sha256": "d5b899a0dcad1c206c5d2330209217585b88d76168f6cde50787cd719daf1742",
+      "plateifu": "9893-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9893-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9893-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10870972,
+      "sha256": "7f62c018421ba28a22d9a4e556a452172e1f9facc7eb2debe6f18f3b4e51d472",
+      "plateifu": "9893-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9894-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9894-12702-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10025305,
+      "sha256": "2bfe766165e541ee5a2cf4a9c1b295b7ee37247ca0f987cf5ddcaab77ca0dcde",
+      "plateifu": "9894-12702"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9894-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9894-12703-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10958080,
+      "sha256": "5b50729af081ced6f064e30d78625208c7488a2df9390716127e51d4e8742dc2",
+      "plateifu": "9894-12703"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9894-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9894-12704-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10545873,
+      "sha256": "4b24315ca656c0e5c7e11eb086d966b86529dd4823c074eabaa0711f0daa0b2f",
+      "plateifu": "9894-12704"
+    },
+    {
+      "role": "input_MAPS",
+      "path": "C:\\Users\\Utilisateur\\Downloads\\manga-9894-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "relative_path": "manga-9894-12705-MAPS-HYB10-MILESHC-MASTARSSP.fits.gz",
+      "size_bytes": 10835603,
+      "sha256": "fb2bf276029d5163b59d2634dbc14a40525a2b8a85d3a5690b3e9a439a7f143d",
+      "plateifu": "9894-12705"
+    }
+  ],
+  "decision_snapshot": {
+    "C1": "PASS",
+    "C2a": {
+      "median_delta": 0.09397,
+      "equivalence": "NOT_DEMONSTRATED",
+      "forward_model_insufficiency": "NO"
+    },
+    "C2b": {
+      "median_delta": 0.037175,
+      "equivalence": "NOT_DEMONSTRATED",
+      "forward_model_insufficiency": "NO"
+    },
+    "C3_primary_f0.3": {
+      "D_obs": 0.5761,
+      "D_mock": 0.539419,
+      "claim": true
+    },
+    "C3_secondary_f0.7": {
+      "D_obs": 0.5761,
+      "D_mock": 0.517118,
+      "claim": true
+    },
+    "B2_status": "CLOSED; archive reconciliation does not reopen the astrophysical claim"
+  }
+}

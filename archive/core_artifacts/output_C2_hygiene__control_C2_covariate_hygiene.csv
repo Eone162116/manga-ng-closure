@@ -1,0 +1,9 @@
+run,covariate,N_total,N_delta_finite,N_covariate_valid,N_used,N_excluded_covariate
+C2a,re_psf,195,173,175,159,20
+C2a,logMstar,195,173,176,160,19
+C2a,z,195,173,176,160,19
+C2a,ba,195,173,176,160,19
+C2b,re_psf,195,180,175,166,20
+C2b,logMstar,195,180,176,167,19
+C2b,z,195,180,176,167,19
+C2b,ba,195,180,176,167,19
